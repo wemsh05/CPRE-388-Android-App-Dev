@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/tt_charcoal">
+
+    <TextView
+        android:id="@+id/quiz_title_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:text="@string/flashcards_quiz_title"
+        android:textColor="@color/tt_text_primary"
+        android:paddingBottom="8dp" />
+
+    <TextView
+        android:id="@+id/quiz_score_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/flashcards_score_default"
+        android:textColor="@color/tt_text_secondary"
+        android:paddingBottom="4dp" />
+
+    <TextView
+        android:id="@+id/quiz_question_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textColor="@color/tt_text_primary"
+        android:paddingBottom="12dp" />
+
+    <RadioGroup
+        android:id="@+id/quiz_options_group"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical" />
+
+    <Button
+        android:id="@+id/quiz_next_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/flashcards_next"
+        style="@style/Widget.TextTiles.Button" />
+
+</LinearLayout>

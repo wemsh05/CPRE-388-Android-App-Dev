@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="teal_highlight">#008080</color>
+    <color name="teal_highlight_pressed">#00B3B3</color>
+    <color name="tt_green">#2AAA4B</color>
+    <color name="tt_green_dark">#1E8C3B</color>
+    <color name="tt_yellow">#C9B458</color>
+    <color name="tt_yellow_dark">#A7933E</color>
+    <color name="tt_charcoal">#FFFFFF</color>
+    <color name="tt_charcoal_light">#F0F0F0</color>
+    <color name="tt_text_primary">#121213</color>
+    <color name="tt_text_secondary">#555555</color>
+    <color name="tt_surface">#FFFFFF</color>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1020068363483",
+    "project_id": "cpre388project2-a241d",
+    "storage_bucket": "cpre388project2-a241d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020068363483:android:4c705fca23752ecab9e0fe",
+        "android_client_info": {
+          "package_name": "com.example.cpre388proj2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5XG_fHqH817huB-xTOoHDS2k7Ia5crm4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

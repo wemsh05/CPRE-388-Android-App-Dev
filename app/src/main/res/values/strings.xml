@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">CprE388Proj2</string>
+    <string name="welcome">Welcome</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="create_account">Create Account</string>
+    <string name="logout">Sign Out</string>
+
+    <!-- Folder browser -->
+    <string name="folder_root">/</string>
+    <string name="folder_up">Up</string>
+    <string name="folder_refresh">Refresh</string>
+    <string name="folder_add_note">Add Note</string>
+    <string name="folder_add_folder">Add Folder</string>
+    <string name="folder_delete_folder">Delete Folder</string>
+    <string name="folder_rename_folder">Rename Folder</string>
+    <string name="search_hint">Search notes by title...</string>
+
+    <!-- Text Note screen -->
+    <string name="text_note_title">Text Note</string>
+    <string name="text_note_hint">Write your note here…</string>
+    <string name="action_back">Back</string>
+    <string name="action_save">Save</string>
+    <string name="action_add_photo">Add Photo</string>
+    <string name="attachments_label">Attachments</string>
+
+    <!-- Calendar Note screen -->
+    <string name="calendar_note_title">Calendar Note</string>
+    <string name="calendar_add_event">Add Event</string>
+    <string name="calendar_event_title_hint">Event title</string>
+    <string name="calendar_event_description_hint">Description</string>
+    <string name="calendar_pick_start">Start</string>
+    <string name="calendar_pick_end">End</string>
+    <string name="calendar_delete_event">Delete event</string>
+    <string name="calendar_invalid_times">Invalid start/end times</string>
+    <string name="calendar_datetime_not_set">Not set</string>
+
+    <!-- Checklist Note screen -->
+    <string name="checklist_note_title">Checklist Note</string>
+    <string name="checklist_add_item">Add Item</string>
+    <string name="checklist_item_hint">Item</string>
+    <string name="checklist_delete_item">Delete item</string>
+
+    <!-- Flashcards Note screen -->
+    <string name="flashcards_note_title">Flashcards</string>
+    <string name="flashcards_add_card">Add Card</string>
+    <string name="flashcards_question_hint">Question</string>
+    <string name="flashcards_option_hint">Option</string>
+    <string name="flashcards_correct_label">Correct</string>
+    <string name="flashcards_generate_from_text">Generate Flashcards</string>
+    <string name="flashcards_generating">Generating flashcards…</string>
+    <string name="flashcards_generation_failed">Flashcard generation failed</string>
+    <string name="flashcards_save">Save Deck</string>
+    <string name="flashcards_quiz_title">Flashcards Quiz</string>
+    <string name="flashcards_next">Next</string>
+    <string name="flashcards_finish">Finish</string>
+    <string name="flashcards_score">Score: %1$d / %2$d</string>
+    <string name="flashcards_score_default">Score: 0 / 0</string>
+    <string name="flashcards_empty">No flashcards available</string>
+    <string name="flashcards_correct">Correct!</string>
+    <string name="flashcards_incorrect">Incorrect</string>
+    <string name="flashcards_generating_short">Generating…</string>
+    <string name="flashcards_review_header">Review incorrect answers</string>
+    <string name="flashcards_review_item">Q: %1$s\nA: %2$s</string>
+    <string name="flashcards_all_correct">All answers were correct. Great job!</string>
+
+    <!-- Common -->
+    <string name="delete">Delete</string>
+    <string name="attachment_failed">(failed)&#10;%1$s</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="attachment_preview">Attachment preview</string>
+
+    <!-- Main screen buttons -->
+    <string name="browse_notes">Browse Notes</string>
+    <string name="manage_tags">Tags</string>
+
+    <!-- Navigation labels -->
+    <string name="nav_all">All</string>
+    <string name="nav_folders">Folders</string>
+    <string name="nav_text">Text</string>
+    <string name="nav_checklist">Checklist</string>
+    <string name="nav_calendar">Calendar</string>
+
+    <!-- Tags screen -->
+    <string name="tag_name_hint">Tag name</string>
+    <string name="add_tag">Add Tag</string>
+
+    <!-- Title for the app name in the header -->
+    <string name="title_text_tiles">Text Tiles</string>
+</resources>

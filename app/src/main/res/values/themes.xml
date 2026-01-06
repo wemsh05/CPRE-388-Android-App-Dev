@@ -1,0 +1,13 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.CprE388Proj2" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/tt_charcoal</item>
+        <item name="colorPrimary">@color/tt_green</item>
+        <item name="colorSecondary">@color/tt_yellow</item>
+        <item name="colorSurface">@color/tt_surface</item>
+        <item name="android:textColorPrimary">@color/tt_text_primary</item>
+        <item name="android:textColorSecondary">@color/tt_text_secondary</item>
+    </style>
+
+    <style name="Theme.CprE388Proj2" parent="Base.Theme.CprE388Proj2" />
+</resources>

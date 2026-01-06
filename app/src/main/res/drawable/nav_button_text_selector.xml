@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Selected/Activated state - white text for visibility on teal -->
+    <item android:state_selected="true" android:color="@android:color/white" />
+    <item android:state_activated="true" android:color="@android:color/white" />
+    <!-- Default state - default text color -->
+    <item android:color="?android:attr/textColorPrimary" />
+</selector>
+
